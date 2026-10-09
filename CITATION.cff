@@ -1,0 +1,74 @@
+cff-version: "1.2.0"
+message: "If you use EvolTool, please cite the accompanying paper and tau-bench."
+type: software
+title: "EvolTool"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/evoltool-benchmark-project/EvolTool"
+authors:
+  - family-names: Chen
+    given-names: Shuo
+  - family-names: Yin
+    given-names: Zhangyue
+  - family-names: Wang
+    given-names: Yuxin
+  - family-names: Chen
+    given-names: Jiajun
+  - family-names: Hu
+    given-names: Chen
+  - family-names: Wu
+    given-names: Qifeng
+  - family-names: Zheng
+    given-names: Yining
+  - family-names: Chen
+    given-names: Xinchi
+  - family-names: Huang
+    given-names: Xuanjing
+  - family-names: Qiu
+    given-names: Xipeng
+keywords:
+  - LLM agents
+  - Tool use
+  - Tool evolution
+  - Agent evaluation
+preferred-citation:
+  type: conference-paper
+  title: "When APIs Change: Benchmarking LLM Agent Robustness under Tool Evolution"
+  conference:
+    name: NLPCC
+  notes: "Accepted at NLPCC."
+  authors:
+    - family-names: Chen
+      given-names: Shuo
+    - family-names: Yin
+      given-names: Zhangyue
+    - family-names: Wang
+      given-names: Yuxin
+    - family-names: Chen
+      given-names: Jiajun
+    - family-names: Hu
+      given-names: Chen
+    - family-names: Wu
+      given-names: Qifeng
+    - family-names: Zheng
+      given-names: Yining
+    - family-names: Chen
+      given-names: Xinchi
+    - family-names: Huang
+      given-names: Xuanjing
+    - family-names: Qiu
+      given-names: Xipeng
+references:
+  - type: article
+    title: "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains"
+    authors:
+      - family-names: Yao
+        given-names: Shunyu
+      - family-names: Shinn
+        given-names: Noah
+      - family-names: Razavi
+        given-names: Pedram
+      - family-names: Narasimhan
+        given-names: Karthik
+    year: 2024
+    url: "https://arxiv.org/abs/2406.12045"

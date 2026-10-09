@@ -1,0 +1,28 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Evaluation artifacts
+results/
+output_results/
+*.log
+
+# Local migration scratch files
+.migration_tmp/
+
+# Internal migration records
+docs/MIGRATION_PLAN.md
+docs/migration_inventory.csv
+docs/MIGRATION_LOG.md

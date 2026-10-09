@@ -1,0 +1,5 @@
+include LICENSE README.md CITATION.cff run.py .env.example
+include docs/SCENARIOS.md docs/UPSTREAM.md
+recursive-include tau_bench *.json
+recursive-include tau_bench *.md
+recursive-include few_shot_data *.jsonl

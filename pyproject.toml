@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evoltool"
+version = "0.1.0"
+description = "Benchmarking LLM agent robustness under tool evolution"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Shuo Chen" },
+    { name = "Zhangyue Yin" },
+    { name = "Yuxin Wang" },
+    { name = "Jiajun Chen" },
+    { name = "Chen Hu" },
+    { name = "Qifeng Wu" },
+    { name = "Yining Zheng" },
+    { name = "Xinchi Chen" },
+    { name = "Xuanjing Huang" },
+    { name = "Xipeng Qiu" },
+]
+dependencies = [
+    "openai>=1.13.3",
+    "mistralai>=0.4.0",
+    "anthropic>=0.26.1",
+    "google-generativeai>=0.5.4",
+    "tenacity>=8.3.0",
+    "termcolor>=2.4.0",
+    "numpy>=1.26.4",
+    "litellm>=1.41.0",
+    "pydantic>=2,<3",
+]
+
+[project.urls]
+Repository = "https://github.com/evoltool-benchmark-project/EvolTool"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tau_bench", "tau_bench.*"]
+
+[tool.setuptools.package-data]
+"tau_bench.envs.retail.data" = ["*.json"]
+"tau_bench.envs.airline.data" = ["*.json"]
+"tau_bench.envs.retail" = ["*.md"]
+"tau_bench.envs.airline" = ["*.md"]
+
+[tool.setuptools.data-files]
+"share/evoltool/few_shot_data" = ["few_shot_data/*.jsonl"]
